@@ -1,115 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LifeSaga – Life Simulator Game for Android</title>
-  <meta name="description" content="Start a new life in LifeSaga, a life simulator for Android. Choose a country and follow your character's story year by year through life events, relationships and more.">
-  <link rel="canonical" href="https://lifesagathegame.github.io/">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="LifeSaga – Life Simulator Game for Android">
-  <meta property="og:description" content="Choose a country and follow a life from birth to its final chapter in LifeSaga.">
-  <meta property="og:url" content="https://lifesagathegame.github.io/">
-  <meta property="og:image" content="https://lifesagathegame.github.io/lifesaga-background.png">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="LifeSaga – Life Simulator Game for Android">
-  <meta name="twitter:description" content="Choose a country and follow a life from birth to its final chapter in LifeSaga.">
-  <meta name="twitter:image" content="https://lifesagathegame.github.io/lifesaga-background.png">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "VideoGame",
-    "name": "LifeSaga – Life Simulator",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Android",
-    "genre": ["Life simulation", "Simulation"],
-    "url": "https://lifesagathegame.github.io/",
-    "downloadUrl": "https://play.google.com/store/apps/details?id=com.szabi.lifesaga",
-    "author": { "@type": "Organization", "name": "Zemvuu" }
-  }
-  </script>
-  <style>
-    :root { color-scheme: dark; --gold:#f2c477; --muted:#c0c9d8; --panel:#101f3a; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; background:#07142b; color:#f5f6fa; font-family:Arial,Helvetica,sans-serif; line-height:1.7; }
-    .hero { position:relative; width:100%; max-width:1920px; margin:0 auto; }
-    .hero img { display:block; width:100%; height:auto; }
-    .hotspot { position:absolute; display:block; z-index:2; border-radius:12px; cursor:pointer; }
-    .hotspot:focus-visible { outline:3px solid white; outline-offset:3px; }
-    .hotspot:hover { background:rgba(255,255,255,.12); }
-    .play { left:41.1%; top:54.7%; width:17.1%; height:9.3%; }
-    .more { left:44.4%; top:68.3%; width:10.5%; height:5.3%; }
-    .privacy { left:45.8%; top:89.7%; width:8.4%; height:4.1%; }
-    .content { width:min(920px,100%); margin:0 auto; padding:58px 24px 76px; }
-    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.18em; font-size:.76rem; font-weight:700; text-align:center; }
-    h1,h2 { color:var(--gold); line-height:1.2; text-align:center; }
-    h1 { font-size:clamp(2rem,5vw,3.2rem); margin:10px 0 18px; }
-    h2 { font-size:clamp(1.45rem,3vw,2rem); margin:0 0 16px; }
-    .lead { max-width:760px; margin:0 auto 38px; color:var(--muted); text-align:center; font-size:1.08rem; }
-    .section { margin:38px 0; padding:30px clamp(20px,4vw,38px); background:var(--panel); border:1px solid rgba(242,196,119,.18); border-radius:18px; }
-    .section p { margin:0 0 14px; color:var(--muted); }
-    .section p:last-child { margin-bottom:0; }
-    .features { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:22px; }
-    .feature { padding:18px; border-radius:12px; background:rgba(255,255,255,.045); }
-    .feature h3 { margin:0 0 7px; color:#fff; font-size:1.04rem; }
-    .feature p { margin:0; font-size:.94rem; }
-    .cta { text-align:center; margin:44px 0 18px; }
-    .button { display:inline-block; padding:13px 24px; border-radius:999px; background:var(--gold); color:#101827; font-weight:700; text-decoration:none; }
-    .button:hover { background:#ffdaa0; }
-    footer { padding:24px; text-align:center; color:#9daabd; font-size:.9rem; border-top:1px solid rgba(255,255,255,.1); }
-    footer a { color:var(--gold); text-decoration:none; }
-    @media (max-width:620px) { .content { padding:38px 16px 54px; } .features { grid-template-columns:1fr; } .section { padding:23px 19px; } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LifeSaga – Life Simulator | Live a Lifetime, One Year at a Time</title>
+<meta name="description" content="Choose a country, begin a new life and watch every year unfold in LifeSaga, the Android life simulator. Careers, relationships, family, surprises and a lifetime to remember.">
+<link rel="canonical" href="https://lifesagathegame.github.io/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LifeSaga – Life Simulator">
+<meta property="og:description" content="One country. One lifetime. Countless ways a life can unfold.">
+<meta property="og:url" content="https://lifesagathegame.github.io/">
+<meta property="og:image" content="https://lifesagathegame.github.io/lifesaga-background.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LifeSaga – Life Simulator">
+<meta name="twitter:description" content="Choose where your story begins. Discover where life takes you.">
+<meta name="twitter:image" content="https://lifesagathegame.github.io/lifesaga-background.png">
+<meta name="theme-color" content="#090d18">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"LifeSaga – Life Simulator","applicationCategory":"GameApplication","operatingSystem":"Android","genre":["Life simulation","Simulation"],"url":"https://lifesagathegame.github.io/","downloadUrl":"https://play.google.com/store/apps/details?id=com.szabi.lifesaga","author":{"@type":"Organization","name":"Zemvuu"}}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#090d18;--panel:#111a2b;--panel2:#172238;--gold:#e9bd73;--gold2:#f6dba7;--white:#f7f4ed;--muted:#aab4c5;--line:rgba(233,189,115,.19);--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}a{color:inherit}.topbar{height:74px;padding:0 clamp(20px,6vw,88px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.07);background:rgba(9,13,24,.92);position:sticky;top:0;z-index:10;backdrop-filter:blur(14px)}.brand{font-family:var(--serif);font-size:1.55rem;letter-spacing:.04em;color:var(--gold2);text-decoration:none}.brand span{color:#fff}.nav{display:flex;align-items:center;gap:30px;font-size:.88rem;color:#c5ccda}.nav a{text-decoration:none}.nav a:hover{color:var(--gold2)}.nav .nav-cta{padding:10px 17px;border-radius:4px;background:var(--gold);color:#17130d;font-weight:700}
+.hero{min-height:650px;position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;overflow:hidden;padding:70px clamp(22px,8vw,130px) 90px;background:radial-gradient(ellipse at 78% 48%,rgba(173,125,62,.19),transparent 43%),linear-gradient(115deg,#090d18 15%,#101a2b 100%)}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,13,24,.94),rgba(9,13,24,.65) 55%,rgba(9,13,24,.15)),url('lifesaga-background.png') center/cover no-repeat;opacity:.23;pointer-events:none}.hero-copy,.hero-art{position:relative;z-index:1}.kicker{color:var(--gold);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700}.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3.2rem,6.6vw,6.1rem);line-height:.99;letter-spacing:-.045em;margin:22px 0}.hero h1 em{font-weight:400;color:var(--gold2)}.hero-copy>p{max-width:510px;color:#c0c8d6;font-size:1.08rem;line-height:1.8}.actions{display:flex;gap:14px;align-items:center;margin-top:32px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:0 23px;border-radius:4px;background:linear-gradient(135deg,#f3d49a,#d9a95d);color:#19150e;text-decoration:none;font-weight:800;font-size:.9rem;box-shadow:0 9px 28px rgba(0,0,0,.24);transition:transform .2s,filter .2s}.button:hover{transform:translateY(-2px);filter:brightness(1.08)}.text-link{color:#e5c58e;text-decoration:none;font-size:.9rem;padding:10px}.hero-note{margin-top:22px;color:#8490a3;font-size:.78rem;letter-spacing:.04em}
+.hero-art{display:flex;justify-content:center;align-items:center;min-height:450px}.art-frame{width:min(390px,82%);padding:11px;border:1px solid rgba(236,196,126,.38);border-radius:26px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.025));box-shadow:0 35px 100px rgba(0,0,0,.48);transform:rotate(3deg)}.art-frame img{display:block;width:100%;height:auto;border-radius:17px}.art-caption{position:absolute;right:2%;bottom:11%;padding:16px 21px;background:rgba(16,25,42,.92);border:1px solid var(--line);border-radius:5px;box-shadow:0 15px 40px #0007}.art-caption strong{display:block;font-family:var(--serif);font-size:1.15rem;color:var(--gold2);font-weight:400}.art-caption small{color:#aab4c5;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.section-wrap{max-width:1180px;margin:auto;padding:100px 28px}.section-head{text-align:center;max-width:700px;margin:0 auto 48px}.section-head .kicker{display:block;margin-bottom:12px}.section-head h2{font-family:var(--serif);font-size:clamp(2.2rem,4vw,3.6rem);font-weight:400;line-height:1.1;margin:0 0 16px}.section-head p{color:var(--muted);margin:0;font-size:1rem}
+.intro-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(110deg,#101a2b,#0d1422)}.intro-grid{max-width:1180px;margin:auto;padding:70px 28px;display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:center}.intro-title{font-family:var(--serif);font-size:clamp(2rem,3.4vw,3.15rem);line-height:1.12;font-weight:400;margin:0}.intro-title span{color:var(--gold2)}.intro-text{color:var(--muted);font-size:1.02rem}.intro-text p{margin:0 0 13px}.intro-text p:last-child{margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{position:relative;min-height:230px;padding:28px 25px;background:linear-gradient(145deg,#17243a,#101827);border:1px solid var(--line);border-radius:7px;overflow:hidden}.step:after{content:attr(data-number);position:absolute;right:15px;bottom:-37px;font-family:var(--serif);font-size:9rem;color:rgba(233,189,115,.055);line-height:1}.step-no{color:var(--gold);font-size:.72rem;letter-spacing:.17em;font-weight:700}.step h3{font-family:var(--serif);font-weight:400;font-size:1.55rem;margin:20px 0 9px}.step p{position:relative;z-index:1;color:var(--muted);font-size:.91rem;margin:0}
+.life-section{background:#0d1422}.life-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.life-card{padding:27px 28px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(135deg,rgba(24,37,59,.95),rgba(15,24,39,.95));border-radius:6px;display:flex;gap:19px;align-items:flex-start}.life-icon{width:43px;height:43px;flex:0 0 43px;border:1px solid rgba(233,189,115,.35);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-size:1.15rem}.life-card h3{font-family:var(--serif);font-weight:400;font-size:1.35rem;margin:0 0 5px}.life-card p{color:var(--muted);font-size:.9rem;margin:0}
+.ending{padding:100px 25px;text-align:center;background:radial-gradient(ellipse at center,rgba(180,130,67,.16),transparent 60%),#090d18;border-top:1px solid var(--line)}.ending .section-head{margin-bottom:26px}.ending .button{margin-top:12px}.ending-note{color:#8995a8;font-size:.8rem;margin-top:17px}
+footer{padding:27px clamp(20px,6vw,88px);display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid rgba(255,255,255,.08);color:#8590a3;font-size:.82rem}footer a{color:var(--gold2);text-decoration:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:76px;text-align:center}.hero-copy>p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.hero-art{min-height:380px;margin-top:28px}.art-frame{width:min(330px,74%)}.art-caption{right:7%;bottom:5%}.intro-grid{grid-template-columns:1fr;gap:20px}.steps{grid-template-columns:1fr}.step{min-height:185px}}
+@media(max-width:560px){.topbar{height:64px}.nav{gap:13px;font-size:.78rem}.nav a:nth-child(1),.nav a:nth-child(2){display:none}.brand{font-size:1.35rem}.hero{min-height:unset;padding:68px 20px 65px}.hero h1{font-size:3.35rem}.hero-copy>p{font-size:.98rem}.hero-art{min-height:320px}.art-frame{width:75%}.art-caption{right:0;bottom:2%;padding:12px 14px}.section-wrap{padding:72px 19px}.section-head{margin-bottom:32px}.life-grid{grid-template-columns:1fr}.life-card{padding:22px}.intro-grid{padding:58px 21px}.ending{padding:75px 20px}footer{flex-direction:column;text-align:center;gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+</style>
 </head>
 <body>
-  <main>
-    <div class="hero">
-      <img src="lifesaga-background.png" alt="LifeSaga life simulator game">
-      <a class="hotspot play" href="https://play.google.com/store/apps/details?id=com.szabi.lifesaga" aria-label="Get LifeSaga on Google Play"></a>
-      <a class="hotspot more" href="#about" aria-label="Learn more about LifeSaga"></a>
-      <a class="hotspot privacy" href="https://lifesagathegame.github.io/lifesaga-privacy/" aria-label="Privacy Policy"></a>
-    </div>
-
-    <article id="about" class="content">
-      <p class="eyebrow">Android life simulation game</p>
-      <h1>LifeSaga – Live a Life, One Year at a Time</h1>
-      <p class="lead">What could a lifetime look like if you started somewhere else? In LifeSaga, choose a country, begin a new life and follow your character's journey year by year. Every life develops its own story.</p>
-
-      <section class="section">
-        <h2>How Does LifeSaga Work?</h2>
-        <p>Every new game begins with a new life. Choose a country and start at birth. As the years pass, your character grows older and life unfolds through different events, circumstances and milestones.</p>
-        <p>Continue through the years and see how your character's life develops. When that life reaches its end, look back on the journey and start another one.</p>
-      </section>
-
-      <section class="section">
-        <h2>A Lifetime Full of Events</h2>
-        <p>A life is made up of many different parts. LifeSaga follows the changing sides of your character's journey as the years go by.</p>
-        <div class="features">
-          <div class="feature"><h3>Education and career</h3><p>Follow your character's progress through education and working life.</p></div>
-          <div class="feature"><h3>Love and relationships</h3><p>See relationships develop and become part of a character's story.</p></div>
-          <div class="feature"><h3>Family</h3><p>Discover how family and important life events shape a lifetime.</p></div>
-          <div class="feature"><h3>Life circumstances</h3><p>Keep track of important aspects of life, including money, health and happiness.</p></div>
-        </div>
-      </section>
-
-      <section class="section">
-        <h2>Look Back on Every Life</h2>
-        <p>When a life is over, its story does not simply disappear. Review the character's life summary, remember the events along the way and see how that life compares in the Hall of Fame.</p>
-        <p>Each new beginning gives you another story to discover. Try different lives and see where each journey leads.</p>
-      </section>
-
-      <div class="cta">
-        <h2>Start Your Next Life</h2>
-        <p class="lead">Begin a new journey with LifeSaga on Android.</p>
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.szabi.lifesaga">Get LifeSaga on Google Play</a>
-      </div>
-    </article>
-  </main>
-  <footer>
-    <p>LifeSaga – Life Simulator</p>
-    <a href="https://lifesagathegame.github.io/lifesaga-privacy/">Privacy Policy</a>
-  </footer>
+<header class="topbar">
+<a class="brand" href="#" aria-label="LifeSaga home">Life<span>Saga</span></a>
+<nav class="nav" aria-label="Main navigation"><a href="#journey">The journey</a><a href="#stories">What unfolds</a><a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.szabi.lifesaga">Get the game</a></nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy">
+<span class="kicker">An Android life simulator</span>
+<h1>Every life<br>has a <em>story.</em></h1>
+<p>Choose where your story begins. Grow older, face the unexpected and watch an entire lifetime unfold — one year at a time.</p>
+<div class="actions"><a class="button" href="https://play.google.com/store/apps/details?id=com.szabi.lifesaga">▶ &nbsp; Get LifeSaga on Google Play</a><a class="text-link" href="#journey">Discover the game ↓</a></div>
+<div class="hero-note">A NEW BEGINNING. A DIFFERENT LIFE. AN UNWRITTEN STORY.</div>
+</div>
+<div class="hero-art">
+<div class="art-frame"><img src="lifesaga-background.png" alt="LifeSaga – Life Simulator artwork"></div>
+<div class="art-caption"><strong>Your life. Your saga.</strong><small>One year at a time</small></div>
+</div>
+</section>
+<section class="intro-band" id="journey">
+<div class="intro-grid">
+<h2 class="intro-title">You don't steer fate.<br><span>You live it.</span></h2>
+<div class="intro-text"><p>LifeSaga is a text-based life simulator built around the unpredictable rhythm of a lifetime. Start in a country of your choice — or let chance decide — then move forward year by year.</p><p>Some years bring opportunity. Others bring setbacks, relationships, family changes and surprises. You never know exactly what the next year will hold.</p></div>
+</div>
+</section>
+<section class="section-wrap">
+<div class="section-head"><span class="kicker">A life in three acts</span><h2>Where will your story lead?</h2><p>Every new game is a fresh lifetime. Take it one year at a time and see what happens.</p></div>
+<div class="steps">
+<article class="step" data-number="01"><span class="step-no">01 / BEGIN</span><h3>Choose your beginning</h3><p>Pick a country from a wide selection, each with its own income level and life expectancy, or leave the choice to chance.</p></article>
+<article class="step" data-number="02"><span class="step-no">02 / LIVE</span><h3>Let the years unfold</h3><p>Tap Next year and follow a life through education, work, love, family, changing fortunes and unexpected turns.</p></article>
+<article class="step" data-number="03"><span class="step-no">03 / REMEMBER</span><h3>Look back on a lifetime</h3><p>When the story reaches its end, review the life summary and preserve remarkable lives in your Hall of Fame.</p></article>
+</div>
+</section>
+<section class="life-section" id="stories">
+<div class="section-wrap">
+<div class="section-head"><span class="kicker">The unexpected is part of the story</span><h2>A lifetime is never just one thing.</h2><p>Watch different parts of life change as the years pass.</p></div>
+<div class="life-grid">
+<article class="life-card"><div class="life-icon" aria-hidden="true">⌂</div><div><h3>Work &amp; ambitions</h3><p>Follow education, first jobs, career progress, promotions and setbacks.</p></div></article>
+<article class="life-card"><div class="life-icon" aria-hidden="true">♡</div><div><h3>Love &amp; relationships</h3><p>Experience falling in love, marriage, divorce and the people who become part of a life.</p></div></article>
+<article class="life-card"><div class="life-icon" aria-hidden="true">✧</div><div><h3>Family &amp; generations</h3><p>See a family grow and change through partners, children, siblings and grandchildren.</p></div></article>
+<article class="life-card"><div class="life-icon" aria-hidden="true">◈</div><div><h3>Fortune &amp; wellbeing</h3><p>Keep an eye on money, health and happiness as luck and circumstances shift.</p></div></article>
+<article class="life-card"><div class="life-icon" aria-hidden="true">↻</div><div><h3>Second chances</h3><p>Use gems to reroll an event when you want to see how a different turn might change the year.</p></div></article>
+<article class="life-card"><div class="life-icon" aria-hidden="true">★</div><div><h3>Memories that remain</h3><p>Review the final life summary and save your most remarkable stories to the Hall of Fame.</p></div></article>
+</div>
+</div>
+</section>
+<section class="ending">
+<div class="section-head"><span class="kicker">Your next story is waiting</span><h2>One more year.<br>One whole new life.</h2><p>Start a new lifetime and discover where it takes you.</p><a class="button" href="https://play.google.com/store/apps/details?id=com.szabi.lifesaga">Get LifeSaga – Free on Google Play</a><div class="ending-note">No account or sign-in required. Your progress is saved on your device.</div></div>
+</section>
+</main>
+<footer><span>© 2026 LifeSaga – Life Simulator</span><a href="https://lifesagathegame.github.io/lifesaga-privacy/">Privacy Policy</a></footer>
 </body>
 </html>
