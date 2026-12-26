@@ -35,6 +35,23 @@ footer{padding:27px clamp(20px,6vw,88px);display:flex;justify-content:space-betw
 @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:76px;text-align:center}.hero-copy>p{margin-left:auto;margin-right:auto}.actions{justify-content:center}.hero-art{min-height:380px;margin-top:28px}.art-frame{width:min(330px,74%)}.art-caption{right:7%;bottom:5%}.intro-grid{grid-template-columns:1fr;gap:20px}.steps{grid-template-columns:1fr}.step{min-height:185px}}
 @media(max-width:560px){.topbar{height:64px}.nav{gap:13px;font-size:.78rem}.nav a:nth-child(1),.nav a:nth-child(2){display:none}.brand{font-size:1.35rem}.hero{min-height:unset;padding:68px 20px 65px}.hero h1{font-size:3.35rem}.hero-copy>p{font-size:.98rem}.hero-art{min-height:320px}.art-frame{width:75%}.art-caption{right:0;bottom:2%;padding:12px 14px}.section-wrap{padding:72px 19px}.section-head{margin-bottom:32px}.life-grid{grid-template-columns:1fr}.life-card{padding:22px}.intro-grid{padding:58px 21px}.ending{padding:75px 20px}footer{flex-direction:column;text-align:center;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Google Play screenshot gallery */
+.gallery-section{padding:58px 0 72px;background:linear-gradient(180deg,#0d1422,#090d18);border-bottom:1px solid var(--line)}
+.gallery-head{max-width:1180px;padding:0 28px;margin:0 auto 25px;display:flex;align-items:end;justify-content:space-between;gap:20px}
+.gallery-head .kicker{display:block;margin-bottom:8px}.gallery-head h2{font:400 clamp(1.9rem,3.4vw,2.7rem)/1.1 var(--serif);margin:0}.gallery-head p{color:var(--muted);font-size:.86rem;margin:8px 0 0}
+.gallery-track{display:flex;gap:17px;overflow-x:auto;padding:8px max(28px,calc((100vw - 1180px)/2)) 18px;scroll-snap-type:x mandatory;scrollbar-color:#80633d #182235;scrollbar-width:thin}
+.gallery-shot{flex:0 0 clamp(190px,22vw,255px);padding:0;border:1px solid rgba(233,189,115,.28);border-radius:13px;background:#111a2b;overflow:hidden;cursor:zoom-in;scroll-snap-align:start;box-shadow:0 14px 36px #0005;transition:transform .2s,border-color .2s}
+.gallery-shot:hover{transform:translateY(-5px);border-color:var(--gold)}
+.gallery-shot img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#111a2b}
+.gallery-shot:focus-visible{outline:3px solid var(--gold2);outline-offset:4px}
+.gallery-hint{max-width:1180px;padding:0 28px;margin:7px auto 0;color:#8793a7;font-size:.76rem;letter-spacing:.04em}
+.shot-lightbox{position:fixed;inset:0;z-index:1000;background:rgba(3,6,12,.94);display:none;align-items:center;justify-content:center;padding:24px}
+.shot-lightbox.open{display:flex}.shot-lightbox img{max-width:min(92vw,620px);max-height:88vh;object-fit:contain;border-radius:8px;box-shadow:0 20px 80px #000}
+.lightbox-close{position:absolute;top:18px;right:22px;width:46px;height:46px;border:1px solid #ffffff55;border-radius:50%;background:#172238;color:#fff;font-size:1.8rem;cursor:pointer}
+.lightbox-label{position:absolute;bottom:15px;left:0;right:0;text-align:center;color:#c5ccda;font-size:.78rem}
+@media(max-width:560px){.gallery-section{padding:43px 0 52px}.gallery-head{padding:0 20px}.gallery-track{padding-left:20px;padding-right:20px;gap:13px}.gallery-shot{flex-basis:68vw;max-width:245px}.gallery-hint{padding:0 20px}.shot-lightbox{padding:12px}.shot-lightbox img{max-width:96vw;max-height:84vh}}
+
 </style>
 </head>
 <body>
@@ -55,6 +72,23 @@ footer{padding:27px clamp(20px,6vw,88px);display:flex;justify-content:space-betw
 <div class="art-frame"><img src="lifesaga-background.png" alt="LifeSaga – Life Simulator artwork"></div>
 <div class="art-caption"><strong>Your life. Your saga.</strong><small>One year at a time</small></div>
 </div>
+</section>
+
+<section class="gallery-section" aria-label="LifeSaga game screenshots">
+<div class="gallery-head"><div><span class="kicker">Inside the game</span><h2>See LifeSaga in action.</h2><p>Real screenshots from the Google Play listing. Tap any image to enlarge it.</p></div></div>
+<div class="gallery-track" aria-label="Swipe to browse LifeSaga screenshots">
+<button class="gallery-shot" type="button" data-shot="0" aria-label="Enlarge LifeSaga screenshot 1"><img src="https://play-lh.googleusercontent.com/K_RZwK7cx8JexpnJKVixCk_YC3Y4Vc6oYfSKOgY8s1Vftahdfdi-hAiNpXWSgwHvn0qDxEgKGETzdsaz4vPjMpQ=s0" alt="LifeSaga gameplay screenshot 1" loading="eager"></button>
+<button class="gallery-shot" type="button" data-shot="1" aria-label="Enlarge LifeSaga screenshot 2"><img src="https://play-lh.googleusercontent.com/sJc0LLt_M4jELJZKfvT4fkNyrjph5fZuXttCiIIrdwjD8PJzLTZjlSyR6PO_RFSTv6LinrBVjIWqhodgcF191g=s0" alt="LifeSaga gameplay screenshot 2" loading="eager"></button>
+<button class="gallery-shot" type="button" data-shot="2" aria-label="Enlarge LifeSaga screenshot 3"><img src="https://play-lh.googleusercontent.com/4mMRwevzuT1GbFytRgZbWJcNkGnNBky8by7MfULTn9N0o-1HiG0pU6SltNcIag-X43JRuJVCUPZYKOl0YO2fwQ=s0" alt="LifeSaga gameplay screenshot 3" loading="eager"></button>
+<button class="gallery-shot" type="button" data-shot="3" aria-label="Enlarge LifeSaga screenshot 4"><img src="https://play-lh.googleusercontent.com/i0r5gZi1Buf5BhfL4dIumjZ1QNzacYdJ3DM-nET17C4Hc1JwQGuUS6Z28eZ0cR_dL6UG4GOnCoB6VVyr4Z4N-_s=s0" alt="LifeSaga gameplay screenshot 4" loading="lazy"></button>
+<button class="gallery-shot" type="button" data-shot="4" aria-label="Enlarge LifeSaga screenshot 5"><img src="https://play-lh.googleusercontent.com/d1nBJhr8TSH0HbbntLjJN2IewKlodqvHMVp5oOVAzcWFD9nEdwCQ3M3O8lwA7eHEsFe5RvX5gB122Bwxgjo2xA=s0" alt="LifeSaga gameplay screenshot 5" loading="lazy"></button>
+<button class="gallery-shot" type="button" data-shot="5" aria-label="Enlarge LifeSaga screenshot 6"><img src="https://play-lh.googleusercontent.com/TZTpQMtzCTag7mTDazBFurMLEst4-ky4UI3lfVZAGr6OSz2IDkME_krVxiEGxrFDe2vn-KJ3LsaLmO8l7hVTCg=s0" alt="LifeSaga gameplay screenshot 6" loading="lazy"></button>
+<button class="gallery-shot" type="button" data-shot="6" aria-label="Enlarge LifeSaga screenshot 7"><img src="https://play-lh.googleusercontent.com/qC6wJmmhOpHRPIi54chzgFbJmnNGSWP5GDC5V7VljaimZ0FQCJEBNznlREbwDbKANp1o1KNit-1pI-erR0yzNqs=s0" alt="LifeSaga gameplay screenshot 7" loading="lazy"></button>
+<button class="gallery-shot" type="button" data-shot="7" aria-label="Enlarge LifeSaga screenshot 8"><img src="https://play-lh.googleusercontent.com/6z1X_tfAI_v32VQ-f9c94mFJEs6y6GwWvje9-wiGH1SIZdzVs9P71n_pDM2Gcdkv6IxdZiaQuiHyNWLGv9tzdg=s0" alt="LifeSaga gameplay screenshot 8" loading="lazy"></button>
+<button class="gallery-shot" type="button" data-shot="8" aria-label="Enlarge LifeSaga screenshot 9"><img src="https://play-lh.googleusercontent.com/LqYg2HluwwfC9OPwfhSR1y0_5MaryaPNPJlKv3WjU6rqnCxwAG8CEj3XdumaFyKIwGwIuOG6H1v9ZU2f8veZ0g=s0" alt="LifeSaga gameplay screenshot 9" loading="lazy"></button>
+<button class="gallery-shot" type="button" data-shot="9" aria-label="Enlarge LifeSaga screenshot 10"><img src="https://play-lh.googleusercontent.com/WO5wF-u9rrC5OOpOGf_GZRPWKg4RGwRBaVTG321C9HZ44QrkohQsk1K_REvnUIw6mjwnUPpYiT0ZPXC1870S=s0" alt="LifeSaga gameplay screenshot 10" loading="lazy"></button>
+<button class="gallery-shot" type="button" data-shot="10" aria-label="Enlarge LifeSaga screenshot 11"><img src="https://play-lh.googleusercontent.com/ZXAdi48_P1-c7NWzSEZcp48GyWcA7cHwf3n4_Tu_tRz7s1QOZX1RAehYOlZl2RfWUMAU27f6nm2UwYsJ6NOl=s0" alt="LifeSaga gameplay screenshot 11" loading="lazy"></button>
+</div><div class="gallery-hint">Swipe or scroll horizontally to explore all screenshots →</div>
 </section>
 <section class="intro-band" id="journey">
 <div class="intro-grid">
@@ -88,5 +122,15 @@ footer{padding:27px clamp(20px,6vw,88px);display:flex;justify-content:space-betw
 </section>
 </main>
 <footer><span>© 2026 LifeSaga – Life Simulator</span><a href="https://lifesagathegame.github.io/lifesaga-privacy/">Privacy Policy</a></footer>
+
+<div class="shot-lightbox" id="shotLightbox" role="dialog" aria-modal="true" aria-label="Enlarged LifeSaga screenshot"><button class="lightbox-close" type="button" aria-label="Close enlarged screenshot">×</button><img id="lightboxImage" alt="Enlarged LifeSaga gameplay screenshot"><div class="lightbox-label">Click outside the image or press Escape to close</div></div>
+<script>
+(()=>{const box=document.getElementById('shotLightbox'),large=document.getElementById('lightboxImage'),close=box.querySelector('.lightbox-close');let previous=null;
+function hide(){box.classList.remove('open');box.setAttribute('aria-hidden','true');large.removeAttribute('src');if(previous)previous.focus()}
+document.querySelectorAll('.gallery-shot').forEach(btn=>btn.addEventListener('click',()=>{previous=btn;large.src=btn.querySelector('img').src;large.alt=btn.querySelector('img').alt;box.classList.add('open');box.setAttribute('aria-hidden','false');close.focus()}));
+close.addEventListener('click',hide);box.addEventListener('click',e=>{if(e.target===box)hide()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.classList.contains('open'))hide()});
+})();
+</script>
+
 </body>
 </html>
